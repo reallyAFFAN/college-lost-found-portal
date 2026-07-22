@@ -141,7 +141,7 @@ function App() {
       <main className="login-page">
         <section className="login-card">
           <span className="logo">🔎</span>
-          <h1>Campus Lost & Found</h1>
+          <h1>TKM Lost & Found</h1>
           <p>{signingUp ? "Create your student account." : "Log in to report or search for items."}</p>
 
           <form onSubmit={handleAuth}>
